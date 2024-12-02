@@ -41,3 +41,6 @@ Primário e Essencial
 
 ### Observações:
 Os relatórios gerados podem ser usados para planejamento estratégico e acompanhamento do desempenho individual e coletivo.
+
+![image](https://github.com/user-attachments/assets/31b145d2-5645-4817-a833-d3e4667e54ef)
+
