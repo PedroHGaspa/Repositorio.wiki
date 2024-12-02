@@ -44,3 +44,7 @@ Os relatórios gerados podem ser usados para planejamento estratégico e acompan
 
 ![image](https://github.com/user-attachments/assets/31b145d2-5645-4817-a833-d3e4667e54ef)
 
+
+![image](https://github.com/user-attachments/assets/82e1d326-1677-4cc8-b030-4f2c28b3ca91)
+
+
