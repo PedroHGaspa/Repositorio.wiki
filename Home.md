@@ -1,4 +1,4 @@
-## Caso 3: Gerar Relatório de Desempenho
+## Caso 3:
 
 **Nome do Caso de Uso:**
 Gerar Relatório de Desempenho.
